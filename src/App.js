@@ -1,19 +1,17 @@
-import axios from 'axios';
-import './App.css';
-import VideoComponent from './video';
+import React from 'react';
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import VideoDashboard from './VideoDashboard';
+import HomePage from './HomePage';
+import VideoDetail from './VideoDetail'; // Import the new component
 
 function App() {
   return (
-    <div className="App">
-      {/* <div className='Video'>
-
-      </div>
-      <div className='Video-upload'>
-
-
-      </div> */}
-      <VideoComponent />
-    </div>
+    
+      <Routes>
+        <Route path="/" element={<HomePage />} />
+        <Route path="/admin" element={<VideoDashboard />} />
+        <Route path="/video/:videoId" element={<VideoDetail />} /> {/* Add this route */}
+      </Routes>
   );
 }
 

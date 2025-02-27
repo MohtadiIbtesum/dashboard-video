@@ -1,0 +1,180 @@
+VideoDashboard.css
+/* VideoDashboard.css (or wherever your CSS is) */
+
+body{
+  margin: 0 !important;
+}
+
+
+/* Sign-in/Sign-out button styles */
+.auth-buttons { /* Or give a more specific class to the container */
+  display: flex; /* Arrange buttons horizontally */
+  justify-content: center; /* Center the buttons */
+  margin-bottom: 20px; /* Space below the buttons */
+}
+
+.auth-buttons button {
+  padding: 10px 15px;
+  background-color: #f00; /* Red background */
+  color: #000; /* Black text */
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 0 10px; /* Space between buttons */
+  font-weight: bold;
+  transition: background-color 0.3s ease; /* Smooth transition on hover */
+}
+
+.auth-buttons button:hover {
+  background-color: #d00; /* Darker red on hover */
+}
+
+/* Style for the welcome message */
+.welcome-message {
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 1.2em; /* Slightly larger font */
+}
+
+/* Style for the "Please sign in" message */
+.sign-in-message {
+  text-align: center;
+  margin-bottom: 20px;
+  font-style: italic;
+  color: #aaa; /* Lighter red */
+}
+
+
+/* ... (Rest of your existing CSS) ... */
+
+.dashboard-container {
+  background-color: #000; /* Black background */
+  color: #f00; /* Red text */
+  font-family: sans-serif;
+  padding: 20px;
+}
+
+.dashboard-title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.upload-section,
+.tag-filter {
+  background-color: #111; /* Darker black for sections */
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+.upload-section input[type="file"],
+.upload-section button {
+  margin-bottom: 10px; /* Space between upload elements */
+  display: block; /* Make elements stack vertically */
+  width: fit-content; /* Adjust width as needed */
+}
+
+.tag-input {
+  display: flex;
+  margin-bottom: 10px;
+}
+
+.tag-input input[type="text"] {
+  flex-grow: 1;
+  padding: 8px;
+  border: 1px solid #333;
+  background-color: #222;
+  color: #f00;
+}
+
+.tag-input button,
+.selected-tags button,
+.delete-button {
+  padding: 8px 12px;
+  background-color: #f00;
+  color: #000;
+  border: none;
+  cursor: pointer;
+  margin-left: 5px;
+}
+
+.selected-tags {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.tag {
+  background-color: #333;
+  color: #f00;
+  padding: 5px 10px;
+  margin: 5px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center; /* Vertically center the x button */
+}
+
+.tag button {
+  margin-left: 5px;
+  background-color: transparent; /* Make background transparent */
+  color: #f00; /* Red x */
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Responsive grid */
+  gap: 20px;
+}
+
+.video-card {
+  border: 1px solid #333;
+  border-radius: 8px;
+  overflow: hidden; /* Hide overflowing video */
+}
+
+.video-card video {
+  width: 100%;
+  display: block; /* Prevent space below video */
+}
+
+.video-info {
+  padding: 10px;
+}
+
+.video-name {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.video-date {
+  font-size: 0.8em;
+  color: #aaa; /* Lighter red for date */
+  margin-bottom: 5px;
+}
+
+.video-tags {
+  display: flex;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.delete-button {
+  background-color: #f00;
+  color: #000;
+  width: 100%;  /* Make delete button full width */
+  text-align: center; /* Center the text */
+}
+
+.tag-label {
+  display: inline-flex;
+  align-items: center;
+  margin-right: 10px;
+  margin-bottom: 5px;
+  cursor: pointer;
+}
+
+.tag-label input[type="checkbox"] {
+  margin-right: 5px;
+}
